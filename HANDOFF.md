@@ -16,7 +16,7 @@ Updated: 2026-12-14 from `main` at `078cf0c4842c72d0b3d86a8c208515e2223510cc`. F
   - f3efc1e 2026-11-04 Delete private browser profiles when the browser closes (#822)
 
 ## Next
-1. unknown: no NEXT.md, STATUS.md or open PR found; the owner must state the next step here.
+1. unknown: no NEXT.md or open PR found. The plan is in `docs/ROADMAP.md` and the status in `docs/STATUS.md`; the owner must state the next step here.
 
 ## Branch and PR
 - Base: `main` at `078cf0c4842c72d0b3d86a8c208515e2223510cc`.
@@ -33,7 +33,7 @@ cargo test
 - CI workflows: ci.yml, freebsd.yml, packaging-lint.yml, release.yml, sonarcloud.yml, windows-arm64.yml.
 
 ## Do not repeat
-- unknown: no record of failed attempts or already-green checks was found in the repo.
+- unknown: no record of failed attempts was found. `docs/STATUS.md` (last updated 2026-11-04) records a baseline audit on 2026-10-23 from `main`: 923 tests passing and clean workspace clippy, layers, fmt and secret scan. That is historical, not a result for the base commit above.
 
 ## Model or lane
 - Follow fleet policy: the author and the reviewer come from different model families; Adi decides merges and deploys.
@@ -42,4 +42,4 @@ cargo test
 ## Pointers
 - Status owner: unknown.
 - Other state files present: `AGENTS.md`, `CLAUDE.md`.
-- Re-check with `python3 -I tools/hl-handoff-audit.py --check --repo .` from harness-library.
+- Re-check with `python3 -I <path to harness-library>/tools/hl-handoff-audit.py --check --repo <path to this checkout>`.
